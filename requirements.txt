@@ -9,3 +9,5 @@ deepagents
 langgraph
 langchain-typesafe
 fastmcp 
+pytest
+langgraph-checkpoint-sqlite
